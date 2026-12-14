@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "rain probability now and hour by hour for the next hours, at my current location, with when rain is likely",
+  "asked": "",
+  "theme": false,
+  "build": "weather",
+  "things": ["umbrella", "raindrops", "rain gauge tube", "weather radar", "puddle", "window with drops"],
+  "ideas": [
+    {
+      "name": "Hourly rain bars",
+      "body": "pale sky ground, deep blue bars, one per hour, the hero percent big on top",
+      "holds": "bar height = rain chance of that hour; hero = chance this hour; verdict = when rain is likely",
+      "detail": "no cloud or drop drawings, no temperature",
+      "own": true,
+      "ground": "#EAF3FB, #1F5FA8, #0E2A47, #7FB2E5; dark #0F1C2B",
+      "type": "rounded",
+      "rows": "hour label under each bar",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Drop row",
+      "body": "row of flat drop shapes on white, each filled from below in blue",
+      "holds": "fill level of each drop = rain chance of that hour",
+      "detail": "only 6 hours fit, no amounts",
+      "own": true,
+      "ground": "#FFFFFF, #2B6CB0, #1A202C, #CBD5E0; dark #111827",
+      "type": "rounded",
+      "rows": "hour under each drop",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Rain gauge tube",
+      "body": "tall graduated tube at the left, water level in blue, verdict text at the right",
+      "holds": "water level = highest chance in the next 3 hours",
+      "detail": "no hour by hour detail in small",
+      "own": true,
+      "ground": "#F4F8FC, #3478C6, #12263F, #A9C8EA; dark #0D1826",
+      "type": "default",
+      "rows": "next rainy hours as text rows",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain card",
+      "body": "white card, dark ink, gray text, one blue area line of chance",
+      "holds": "line height = rain chance per hour; hero = chance now",
+      "detail": "no color states",
+      "own": false,
+      "ground": "#FFFFFF, #1C1C1E, #8E8E93, #2F7DDB; dark #1C1C1E",
+      "type": "default",
+      "rows": "time and percent",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
