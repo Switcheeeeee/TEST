@@ -1,0 +1,33 @@
+{
+ "skill": "f7b2356d.b5a1db95",
+ "harness": "1.1",
+ "name": "Risque de pluie",
+ "prompt": "Crée moi un widget que je pourrai consulter sur l'écran d'accueil de mon iPhone. Le but est d'avoir le risque de pluie en continue dans la journée pour les prochaines heures en fonction de ma localisation. Affiche aussi la température dans le widget",
+ "look": {
+  "level": 3,
+  "style": "Hourly rain bars",
+  "idea": "Chance of rain now and hour by hour here",
+  "hero": "Rain chance this hour, under the place",
+  "archetype": "chart",
+  "palette": "pale sky ground with deep blue hour bars; deep rain blue with white ink when rain is likely now",
+  "type": "default"
+ },
+ "hosts": [
+  "api.open-meteo.com"
+ ],
+ "location": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  }
+ ]
+}
